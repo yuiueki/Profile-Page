@@ -30,7 +30,7 @@
   width: 要素の横幅 //-->
 
   <div class = "wrapper">
-    <h1 class = "name"> 山田花子</h1>
+    <h1 class = "name"> ---- </h1>
   </div>
 
   <div class = "container">
@@ -42,19 +42,19 @@
     <h2 class = "section-ttl">プロフィール</h2>
 
     <p>生年月日:1998.2.26</p>
-    <p>出身：アメリカ in ニューヨーク</p>
-    <p>趣味：カメラ / 絵を描くこと</p>
+    <p>出身：---- </p>
+    <p>趣味：----- </p>
     <p>好きな言葉：Freedom of choice for everyone</p>
   </section>
 
 
     <section class = "section-wrap">
       <h2 class = "section-ttl">略歴</h2>
-      <p>1998年2月：アメリカ in ニューヨークに産まれる</p>
-      <p>2004年4月：ニューヨークの小学校に入学</p>
-      <p>2008年12月：両親の仕事の関係で日本に移住</p>
-      <p>2016年4月：写真の専門学校に入学</p>
-      <p>2018年12月：Webデザインスクールに入学</p>
+      <p>1998年2月：</p>
+      <p>2004年4月：</p>
+      <p>2008年12月：</p>
+      <p>2016年4月：</p>
+      <p>2018年12月：/p>
 
     <section class = "section-wrap">
       <h2 class = "section-ttl">私の作品</h2>
